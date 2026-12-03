@@ -1,0 +1,104 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif; 
+    color: #ffffff;
+}
+.header img {
+    display: block; 
+    width: 318px; 
+    margin-left: auto; 
+    margin-right: auto;
+}
+.archive {
+    width: 960px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.article-author { 
+    width: 50%; 
+    float: left;
+}
+.article-created-date { 
+    text-align: right;
+}
+.article {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.article h1 {
+    text-align: center;
+}
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+.content {
+    width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+.content h1 {
+    color: #ffffff;
+}
+.content form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.content input[type="text"],
+.content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+}
+.content textarea {
+    height: 200px;
+    resize: vertical;
+}
+.content input[type="submit"] {
+    padding: 10px 30px;
+    background-color: #ffffff;
+    color: #1abc9c;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.content input[type="submit"]:hover {
+    background-color: #e0e0e0;
+}
+.errors {
+    color: #ffcccc;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.header {
+    position: relative;
+    margin-bottom: 20px;
+}
+.auth-links {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.auth-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+.auth-links a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.title }}</title>
+    {% load static %}
+	<link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body class="article">
+    <div class="header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python Logo">
+    </div>
+	
+	<div class="auth-links">
+    <a href="/login/">Вход</a>
+    <a href="/register/">Регистрация</a>
+	</div>
+    
+    <h1>{{ post.title }}</h1>
+    <p>{{ post.author.username }} | {{ post.created_date }}</p>
+    <p>{{ post.text }}</p>
+    
+    <a href="/" class="back-link">Все записи</a>
+</body>
+</html>
